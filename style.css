@@ -1,0 +1,60 @@
+*
+{
+    margin:0;
+}
+/* head+body */
+body{
+    background-color: rgb(221, 228, 240);
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+header{
+    background-color: #4a90e2;
+    color:white;
+     text-align: center;
+
+}
+header nav a{
+    color:white;
+    text-decoration: none;
+    margin:0 15px;
+}
+header nav a:hover
+{
+    color:orangered;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#about,#projects
+{
+    margin-left:20px ;
+}
+
+#about h2,#projects h2{
+    color:brown;
+    text-decoration: underline;
+}
+
+#projects
+{
+    display: flex;
+   
+    margin: 30px 30px;
+}
+
+#card
+{
+    background-color:  white;
+       margin: 10px 10px;
+    border-radius: 10px;
+    padding:30px;
+
+}
+
+footer p{
+    background-color: #4a90e2;
+    color:white;
+    text-align: center;
+    padding: 10px;
+}
